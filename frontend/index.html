@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Recommendation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>🎓 College Recommendation System</h2>
+
+    <input type="text" id="name" placeholder="Enter Name (Optional)"><br>
+
+    <input type="number" id="math" placeholder="Math Marks (0-100)" min="0" max="100" required><br>
+    <input type="number" id="physics" placeholder="Physics Marks (0-100)" min="0" max="100" required><br>
+    <input type="number" id="chemistry" placeholder="Chemistry Marks (0-100)" min="0" max="100" required><br>
+
+    <select id="caste" required>
+        <option value="">Select Caste</option>
+        <option value="OC">OC</option>
+        <option value="BC">BC (+5 bonus)</option>
+        <option value="MBC">MBC (+10 bonus)</option>
+        <option value="SC">SC (+15 bonus)</option>
+        <option value="ST">ST (+20 bonus)</option>
+    </select><br>
+
+    <select id="interested_college">
+        <option value="">Select Interested College (Optional)</option>
+        <option value="Anna University">Anna University (190)</option>
+        <option value="PSG College">PSG College (180)</option>
+        <option value="CIT">CIT (170)</option>
+        <option value="Kumaraguru College">Kumaraguru College (160)</option>
+        <option value="Sri Krishna College">Sri Krishna College (150)</option>
+        <option value="Bannari Amman Institute">Bannari Amman Institute (140)</option>
+        <option value="Sona College">Sona College (130)</option>
+        <option value="Local College">Local College (0)</option>
+    </select><br>
+
+    <button onclick="predict()">Check Recommendation</button>
+
+    <div id="result"></div>
+    <div id="error" style="color: red;"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
